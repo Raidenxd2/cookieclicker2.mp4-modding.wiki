@@ -1,0 +1,1 @@
+Step 1: Download [this](https://raw.githubusercontent.com/Raidenxd2/cookieclicker2.mp4-modding/main/examples/mod.json) (rightclick > save link as... > file type all files > name mod.json)
