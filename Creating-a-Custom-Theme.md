@@ -20,23 +20,44 @@ I found this random screenshot in the basement. <br />
 ![crash](https://user-images.githubusercontent.com/64755433/211166366-1b1ed366-1882-4580-9234-c99dda2ebcf6.png) <br />
 Step 12: Go to Cookieclicker2.mp4 Theme Manager > Theme Manager... <br />
 ![image](https://user-images.githubusercontent.com/64755433/211166459-f7bc7b39-343b-478a-bb5e-b04eb7725a76.png) <br />
-Step 13: Go to Create <br /> new Scene" <br />
-![image](https://user-images.githubusercontent.com/64755433/211166491-4f17e974-6a73-4c77-a3d2-d51a98c3f658.png) <br />
-You should now see a Scene like this <br />
-![image](https://user-images.githubusercontent.com/64755433/211166590-6856311b-b8c9-4826-94ef-5a5490b436ec.png) <br />
-
+Step 13: Go to Create <br /> 
 Step 14: Enter a Scene name then press "Create new Scene" <br />
 ![image](https://user-images.githubusercontent.com/64755433/211166491-4f17e974-6a73-4c77-a3d2-d51a98c3f658.png) <br />
 You should now see a Scene like this <br />
 ![image](https://user-images.githubusercontent.com/64755433/211166590-6856311b-b8c9-4826-94ef-5a5490b436ec.png) <br />
 Step 15: Make the Scene however you like! Make sure to look at the Unsupported and Android parts of this page. <br />
 Step 16: Make sure that all of your Game Objects are a parent of "---customTheme---" <br />
-![image](https://user-images.githubusercontent.com/64755433/211169835-37529a19-e29e-4634-839d-e54e9ff5df58.png)
+![image](https://user-images.githubusercontent.com/64755433/211169835-37529a19-e29e-4634-839d-e54e9ff5df58.png) <br />
+Step 17: Make a Prefab of the "---customTheme---" Game object by dragging it to the assets panel <br />
+![drag](https://user-images.githubusercontent.com/64755433/211171482-63db8742-ae21-4cde-a797-7398887ba42c.png) <br />
+Step 18: Go to Cookieclicker2.mp4 Theme Manager > Theme Manager... <br />
+![image](https://user-images.githubusercontent.com/64755433/211166459-f7bc7b39-343b-478a-bb5e-b04eb7725a76.png) <br />
+Step 19: Go to Other then click "Asset Bundle Browser" <br />
+![image](https://user-images.githubusercontent.com/64755433/211171602-eafb89fc-07b9-4a05-a75e-0f3fffb7568c.png) <br />
+Step 20: Select your Scene in the Assets window. <br />
+![SelectThis!!!1](https://user-images.githubusercontent.com/64755433/211171633-a396d886-a06e-42a2-96bf-2eb1aa972ee7.png) <br />
+Step 21: In the bottom right corner dropdown near "AssetBundle", select New... then type in "customTheme" then press enter. <br />
+![DoThis!!!](https://user-images.githubusercontent.com/64755433/211171694-f96483ab-44f2-4478-9a58-f3ba27b48330.png) <br />
+Step 22: Press the refresh button in the Asset Bundle Browser window <br />
+![image](https://user-images.githubusercontent.com/64755433/211171748-fc0ce404-eb4d-4256-b47a-00a61d7338a5.png) <br />
+Step 23: Click the "customtheme" button in the Asset Bundle Browser window <br />
+![Name](https://user-images.githubusercontent.com/64755433/211171792-eb7c2201-5194-42b1-855c-c00070012ae3.png) <br />
+Step 24: Click a item in the assets pane then press CTRL+A to select all of them. <br />
+![image](https://user-images.githubusercontent.com/64755433/211171871-5af00534-2031-4194-a981-5de318041f1e.png) <br />
+Step 25: In the Inspector, you should see a "Narrow the Selection" prompt. Click on one of them, then in the bottom right corner dropdown near "AssetBundle", select "customtheme". Repeat this for all of them. <br />
+Step 26: Select your Scene asset, then in the bottom right corner dropdown near "AssetBundle", select "None". <br />
+Step 27: Click "Create mod.json" a new window should pop up, fill out all of the info, then press "Create", A prompt should pop up asking if you want to create the mod.json file <br />
+![image](https://user-images.githubusercontent.com/64755433/211172184-30718412-a6bf-4936-bd8c-5a974b8cc57b.png) <br />
+Step 28: Go back to the Theme Manager window, then go to Build, then if you have baked lighting, click "Bake Prefab Lightmaps", then for each platform you want your theme to be on, click on each of the buttons for them. <br />
+![image](https://user-images.githubusercontent.com/64755433/211172554-c398930c-0df0-4156-9180-57e9b29ac006.png) <br />
 
 
 
 # Unsupported
-Scripts. I do not know anything else that's unsupported.
+Scripts. I do not know anything else that's unsupported. <br />
 
 # Android
-You should keep your vertices below 100k for performance.
+You should keep your vertices below 100k for performance. <br />
+Make sure to bake your lighting! ([tutorial](https://www.youtube.com/watch?v=VnG2gOKV9dw)) <br />
+<br />
+# Thank you for reading this page on how to make a VRChat World! (Complicated Edition)
