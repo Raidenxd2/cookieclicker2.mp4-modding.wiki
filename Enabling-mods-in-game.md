@@ -1,4 +1,22 @@
-# Method 1: Use the registry editor (Windows only) <br />
+# Method 1: Enable Beta Content In-Game (All platforms) <br />
+Step 1: Go to Options > Top left button <br />
+![CLICKHERE](https://user-images.githubusercontent.com/64755433/211164337-d9f03374-2191-4687-a95e-0de47105f7c5.png) <br />
+
+Step 2: Read the warning that pops up then press Yes. <br />
+![01-07-2023 01;03;41](https://user-images.githubusercontent.com/64755433/211164382-74888bae-cf05-4720-99f1-adbe2bc96ef3.png) <br />
+
+Step 3: Enable the "Mods" checkbox. <br />
+Step 4: Go back then reload the game. <br />
+Step 5: Read the warning that pops up on startup then press OK. <br />
+![image](https://user-images.githubusercontent.com/64755433/206789423-51730e56-f1a0-409d-ba50-a4b7f96011a8.png) <br />
+
+Step 6: Press options then check if theres a "Mods (beta)" button. <br />
+![image](https://user-images.githubusercontent.com/64755433/206789681-970b2705-1dd4-4ae6-a3bb-94bb8bbaff7f.png) <br />
+You have enabled mods!
+
+
+
+# Method 2: Use the registry editor (Windows only) <br />
 <br />
 Step 1: Press Windows key + R to open the run box then type in: regedit.exe <br />
 
