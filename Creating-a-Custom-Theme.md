@@ -18,8 +18,25 @@ Step 10: Click the + icon then "Add package from git URL..." then paste the link
 Step 11: Wait 420 years for Unity to finish doing its crap. <br />
 I found this random screenshot in the basement. <br />
 ![crash](https://user-images.githubusercontent.com/64755433/211166366-1b1ed366-1882-4580-9234-c99dda2ebcf6.png) <br />
-Step 12: Go to Cookieclicker2.mp4 > Theme Manager... <br />
+Step 12: Go to Cookieclicker2.mp4 Theme Manager > Theme Manager... <br />
 ![image](https://user-images.githubusercontent.com/64755433/211166459-f7bc7b39-343b-478a-bb5e-b04eb7725a76.png) <br />
-Step 13: Go to Create <br />
+Step 13: Go to Create <br /> new Scene" <br />
+![image](https://user-images.githubusercontent.com/64755433/211166491-4f17e974-6a73-4c77-a3d2-d51a98c3f658.png) <br />
+You should now see a Scene like this <br />
+![image](https://user-images.githubusercontent.com/64755433/211166590-6856311b-b8c9-4826-94ef-5a5490b436ec.png) <br />
+
 Step 14: Enter a Scene name then press "Create new Scene" <br />
-![image](https://user-images.githubusercontent.com/64755433/211166491-4f17e974-6a73-4c77-a3d2-d51a98c3f658.png)
+![image](https://user-images.githubusercontent.com/64755433/211166491-4f17e974-6a73-4c77-a3d2-d51a98c3f658.png) <br />
+You should now see a Scene like this <br />
+![image](https://user-images.githubusercontent.com/64755433/211166590-6856311b-b8c9-4826-94ef-5a5490b436ec.png) <br />
+Step 15: Make the Scene however you like! Make sure to look at the Unsupported and Android parts of this page. <br />
+Step 16: Make sure that all of your Game Objects are a parent of "---customTheme---" <br />
+![image](https://user-images.githubusercontent.com/64755433/211169835-37529a19-e29e-4634-839d-e54e9ff5df58.png)
+
+
+
+# Unsupported
+Scripts. I do not know anything else that's unsupported.
+
+# Android
+You should keep your vertices below 100k for performance.
