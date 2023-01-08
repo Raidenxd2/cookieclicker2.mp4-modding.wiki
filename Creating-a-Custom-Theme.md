@@ -56,7 +56,7 @@ Step 31: Go back to the Theme Manager window, then go to Build, then if you have
 ![image](https://user-images.githubusercontent.com/64755433/211172554-c398930c-0df0-4156-9180-57e9b29ac006.png) <br />
 Step 32: Make a folder for the Custom Theme. <br />
 Step 33: Copy these files into the new folder: Assets/AssetBundles/Android/customTheme_Android.assets, Assets/AssetBundles/Linux/customTheme_Linux.assets, Assets/AssetBundles/Mac/customTheme_Mac.assets, Assets/AssetBundles/Windows/customTheme_Windows.assets, Assets/your_mod_name/mod.json <br />
-Step 34: Copy all of the files in the new folder to %appdata%\..\LocalLow\Raiden\Cookieclicker2_mp4\localmod <br />
+Step 34: Copy all of the files in the new folder to %appdata%\\..\LocalLow\Raiden\Cookieclicker2_mp4\localmod <br />
 Step 35: Open the game and go to Themes and test your Custom Theme. <br />
 Thank you for reading this page on how to make a VRChat World! (Complicated Edition) <br />
 
