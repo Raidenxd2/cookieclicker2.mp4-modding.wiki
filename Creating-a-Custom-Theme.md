@@ -49,6 +49,7 @@ Step 26: Select your Scene asset, then in the bottom right corner dropdown near 
 Step 27: Click "Create mod.json" a new window should pop up, fill out all of the info, then press "Create", A prompt should pop up asking if you want to create the mod.json file <br />
 ![image](https://user-images.githubusercontent.com/64755433/211172184-30718412-a6bf-4936-bd8c-5a974b8cc57b.png) <br />
 Step 28: Go back to the Theme Manager window, then go to Other, then click "Setup Project Render API Settings...". This will require a restart of Unity. <br />
+![image](https://user-images.githubusercontent.com/64755433/211211459-b772054b-f3e2-4504-b498-12ae0d4dbf2c.png) <br />
 Step 31: Go back to the Theme Manager window, then go to Build, then if you have baked lighting, click "Bake Prefab Lightmaps", then for each platform you want your theme to be on, click on each of the buttons for them. <br />
 ![image](https://user-images.githubusercontent.com/64755433/211172554-c398930c-0df0-4156-9180-57e9b29ac006.png) <br />
 Step 32: Make a folder for the Custom Theme. <br />
