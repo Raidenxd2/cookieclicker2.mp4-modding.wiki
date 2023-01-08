@@ -48,9 +48,17 @@ Step 25: In the Inspector, you should see a "Narrow the Selection" prompt. Click
 Step 26: Select your Scene asset, then in the bottom right corner dropdown near "AssetBundle", select "None". <br />
 Step 27: Click "Create mod.json" a new window should pop up, fill out all of the info, then press "Create", A prompt should pop up asking if you want to create the mod.json file <br />
 ![image](https://user-images.githubusercontent.com/64755433/211172184-30718412-a6bf-4936-bd8c-5a974b8cc57b.png) <br />
-Step 28: Go back to the Theme Manager window, then go to Build, then if you have baked lighting, click "Bake Prefab Lightmaps", then for each platform you want your theme to be on, click on each of the buttons for them. <br />
+Step 29: Go to Edit > Project Settings then go to Player then under "Other Settings", uncheck "Auto Graphics API for Windows", "Auto Graphics API for Mac", "Auto Graphics API for Linux" then click the + icon then click Vulkan and make sure its at the top. <br />
+![image](https://user-images.githubusercontent.com/64755433/211174613-393e6df6-35d1-46fb-8d07-38861e396249.png) <br />
+Restart Unity. <br />
+Step 30: Go to the Android tab, then under "Other Settings", uncheck "Auto Graphics API" then click the + icon then click Vulkan and make sure its at the top. <br />
+Step 31: Go back to the Theme Manager window, then go to Build, then if you have baked lighting, click "Bake Prefab Lightmaps", then for each platform you want your theme to be on, click on each of the buttons for them. <br />
 ![image](https://user-images.githubusercontent.com/64755433/211172554-c398930c-0df0-4156-9180-57e9b29ac006.png) <br />
-
+Step 32: Make a folder for the Custom Theme. <br />
+Step 33: Copy these files into the new folder: Assets/AssetBundles/Android/customTheme_Android.assets, Assets/AssetBundles/Linux/customTheme_Linux.assets, Assets/AssetBundles/Mac/customTheme_Mac.assets, Assets/AssetBundles/Windows/customTheme_Windows.assets, Assets/your_mod_name/mod.json <br />
+Step 34: Copy all of the files in the new folder to %appdata%\..\LocalLow\Raiden\Cookieclicker2_mp4\localmod <br />
+Step 35: Open the game and go to Themes and test your Custom Theme. <br />
+Thank you for reading this page on how to make a VRChat World! (Complicated Edition) <br />
 
 
 # Unsupported
@@ -59,5 +67,3 @@ Scripts. I do not know anything else that's unsupported. <br />
 # Android
 You should keep your vertices below 100k for performance. <br />
 Make sure to bake your lighting! ([tutorial](https://www.youtube.com/watch?v=VnG2gOKV9dw)) <br />
-<br />
-# Thank you for reading this page on how to make a VRChat World! (Complicated Edition)
