@@ -67,3 +67,12 @@ Scripts. I do not know anything else that's unsupported. <br />
 # Android
 You should keep your vertices below 100k for performance. <br />
 Make sure to bake your lighting! ([tutorial](https://www.youtube.com/watch?v=VnG2gOKV9dw)) <br />
+
+# [EasyQuestSwitch](https://github.com/JordoVR/EasyQuestSwitch/tree/v1.2.0)
+Easy Quest Switch is supported even though its meant for VRChat. <br />
+EasyQuestSwitch is a Unity editor tool developed for VRChat world creators, it can automate changes to components within a scene as soon as the build platform is changed from PC to Android (for Oculus Quest) or vice versa. <br />
+<br />
+Step 1: Download it from here https://github.com/JordoVR/EasyQuestSwitch/releases/download/v1.2.0/EasyQuestSwitch-v1.2.0.unitypackage <br />
+Step 2: Open the file then import the package. <br />
+Step 3: Go to Window > Easy Quest Switch from the menu bar or open it from the Cookieclicker2.mp4 Theme Manager. <br />
+![image](https://user-images.githubusercontent.com/64755433/211208501-1c0e1bb6-2c76-4ce2-9eaa-aaebd4881ed3.png) <br />
